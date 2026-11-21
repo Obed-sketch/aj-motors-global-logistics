@@ -203,6 +203,21 @@
       .svc h3 { font-size: 1.28rem; font-weight: 600; margin-bottom: 10px; }
       .svc p { margin: 0; color: var(--on-dark-soft); font-size: 1rem; }
 
+      /* ---------- International lane band ---------- */
+      .intl-band { background: var(--accent); color: #14171c; padding: 60px 0; }
+      .intl-in { display: grid; grid-template-columns: 1.35fr 1fr; gap: 38px; align-items: center; }
+      @media (max-width: 860px) { .intl-in { grid-template-columns: 1fr; } }
+      .intl-band .intl-kicker { font-weight: 700; letter-spacing: 0.24em; font-size: 0.8rem; text-transform: uppercase; margin: 0 0 10px; }
+      .intl-band h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 600; }
+      .intl-band .intl-body { margin: 14px 0 26px; font-size: 1.06rem; max-width: 58ch; }
+      .btn-dark { background: #14171c; color: #fff; }
+      .btn-dark:hover { background: var(--charcoal-3); }
+      .routes { display: grid; gap: 14px; }
+      .route { background: rgba(20, 23, 28, 0.94); color: var(--on-dark); border-radius: var(--radius); padding: 18px 20px; }
+      .route .route-line { font-family: "Oswald", sans-serif; font-size: 1.12rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+      .route .route-line .arrow { color: var(--accent); }
+      .route p { margin: 6px 0 0; color: var(--on-dark-soft); font-size: 0.95rem; }
+
       /* ---------- Steps ---------- */
       .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; counter-reset: step; }
       .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 22px; box-shadow: var(--shadow); }
@@ -297,7 +312,7 @@
         <div class="wrap hero-in">
           <p class="company-line">AJ Motors Global Logistics LLC</p>
           <h1>Quality Vehicles. <span class="hl">Delivered Anywhere.</span></h1>
-          <p class="lede">One company for both sides of the road: a hand-picked inventory of cars, trucks, and SUVs for sale — and a full-service logistics team that ships vehicles and freight door-to-door, nationwide and around the world.</p>
+          <p class="lede">One company for both sides of the road: a hand-picked inventory of cars, trucks, and SUVs for sale — and a full-service logistics team that ships vehicles and freight door-to-door, nationwide and around the world, including dedicated lanes from the USA to Ghana (Tema) and Nigeria (Lagos).</p>
           <div class="hero-ctas">
             <a class="btn btn-accent" href="#inventory">Browse Inventory</a>
             <a class="btn btn-ghost" href="#quote">Get a Shipping Quote</a>
@@ -338,7 +353,7 @@
           <div class="sec-head">
             <p class="kicker">Logistics &amp; Transport</p>
             <h2>Shipping &amp; Transport Services</h2>
-            <p>From a single car across town to a fleet across the ocean — one call moves it.</p>
+            <p>From a single car across town to a fleet across the ocean — one call moves it, including regular shipping from U.S. ports to Tema, Ghana and Lagos, Nigeria.</p>
           </div>
           <div class="svc-grid">
             <article class="svc">
@@ -359,13 +374,35 @@
             <article class="svc">
               <div class="svc-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 15l1.5 5h15L21 15M12 3v9M12 3L8 7m4-4l4 4" stroke="#e8860b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 20c2 1.2 4 1.2 6 0s4-1.2 6 0 4 1.2 6 0" stroke="#e8860b" stroke-width="1.8" stroke-linecap="round"/></svg></div>
               <h3>International Vehicle Shipping</h3>
-              <p>Export shipping by container or roll-on/roll-off (RoRo) vessel, with export documentation handled for you from port to port. <span class="tbd-tag">Details TBD</span></p>
+              <p>Vehicle and freight shipping from the USA to Ghana (Port of Tema) and Nigeria (Lagos ports), by container or roll-on/roll-off (RoRo) vessel — with export documentation handled for you from port to port. <span class="tbd-tag">Details TBD</span></p>
             </article>
             <article class="svc">
               <div class="svc-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 17h13M16 17V9h3l2 3v5" stroke="#e8860b" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 9h7v8H6z" stroke="#e8860b" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7.5" cy="19" r="1.7" stroke="#e8860b" stroke-width="1.8"/><circle cx="17.5" cy="19" r="1.7" stroke="#e8860b" stroke-width="1.8"/></svg></div>
               <h3>Heavy Equipment Transport</h3>
               <p>Lowboy and flatbed moves for machinery, construction equipment, and oversized loads — permits and route planning included. <span class="tbd-tag">Details TBD</span></p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- USA TO GHANA & NIGERIA -->
+      <section class="intl-band" aria-label="Shipping from the USA to Ghana and Nigeria">
+        <div class="wrap intl-in">
+          <div>
+            <p class="intl-kicker">International Shipping Lane</p>
+            <h2>Ship From the USA to Ghana &amp; Nigeria</h2>
+            <p class="intl-body">Cars, SUVs, trucks, and freight shipped from U.S. ports to the Port of Tema, Ghana and the Lagos ports, Nigeria — by container or roll-on/roll-off (RoRo). Choose door-to-port or port-to-port service, with export documentation handled for you.</p>
+            <a class="btn btn-dark" href="#quote">Get an International Shipping Quote</a>
+          </div>
+          <div class="routes">
+            <div class="route">
+              <div class="route-line"><span>USA</span><span class="arrow" aria-hidden="true">→</span><span>Tema, Ghana</span></div>
+              <p>Port of Tema — vehicles &amp; freight, door-to-port or port-to-port.</p>
+            </div>
+            <div class="route">
+              <div class="route-line"><span>USA</span><span class="arrow" aria-hidden="true">→</span><span>Lagos, Nigeria</span></div>
+              <p>Lagos ports — vehicles &amp; freight, door-to-port or port-to-port.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -404,7 +441,7 @@
             </div>
             <div class="inc-item">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 1114 0c0 5.7-7 11-7 11z" stroke="#e8860b" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" stroke="#e8860b" stroke-width="2"/></svg>
-              <div><h3>Nationwide Coverage</h3><p>All 50 states, plus international export shipping to major ports worldwide.</p></div>
+              <div><h3>Nationwide Coverage</h3><p>All 50 states, plus international export shipping to major ports worldwide — including Tema, Ghana and Lagos, Nigeria.</p></div>
             </div>
             <div class="inc-item">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17V7l8-4 8 4v10" stroke="#e8860b" stroke-width="2" stroke-linejoin="round"/><path d="M2 17h20M9 21v-6h6v6" stroke="#e8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
